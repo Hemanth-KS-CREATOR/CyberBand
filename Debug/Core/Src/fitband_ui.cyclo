@@ -1,0 +1,13 @@
+../Core/Src/fitband_ui.c:37:13:fillRoundRect	6
+../Core/Src/fitband_ui.c:56:13:fillCircle	4
+../Core/Src/fitband_ui.c:67:13:drawTopArch	5
+../Core/Src/fitband_ui.c:80:13:drawProgressRing	7
+../Core/Src/fitband_ui.c:99:13:drawTextCentered	2
+../Core/Src/fitband_ui.c:107:13:drawMiniTopBar	3
+../Core/Src/fitband_ui.c:119:13:renderWatchFace	2
+../Core/Src/fitband_ui.c:165:13:renderVitals	2
+../Core/Src/fitband_ui.c:197:13:renderWeather	1
+../Core/Src/fitband_ui.c:225:13:renderSpO2	1
+../Core/Src/fitband_ui.c:246:13:renderStress	1
+../Core/Src/fitband_ui.c:271:13:renderMusic	6
+../Core/Src/fitband_ui.c:313:6:Fitband_Render	8
